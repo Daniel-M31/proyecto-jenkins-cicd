@@ -1,0 +1,6 @@
+# Archivos generados por la compilación (Jenkins los crea en cada ejecución)
+/build/
+*.class
+.vscode
+# Archivos con secretos: nunca deben subirse al repositorio
+.env
