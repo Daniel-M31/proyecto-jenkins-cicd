@@ -8,7 +8,7 @@ import java.nio.file.Path;
 public class App {
 
     /** Texto visible en la página. Cambiarlo permite comprobar un nuevo despliegue. */
-    static final String MENSAJE = "Desplegado por Jenkins en el entorno de pruebas.";
+    static final String MENSAJE = "Version 2: Desplegado por Jenkins en el entorno de pruebas.";
 
     /**
      * Construye el saludo del título.
