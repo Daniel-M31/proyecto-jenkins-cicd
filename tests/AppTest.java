@@ -22,7 +22,7 @@ public class AppTest {
 
     public static void main(String[] args) {
         // Pruebas de titulo()
-        verificar("nombre normal", "Hola, Ana", App.titulo("Ana"));
+        verificar("nombre normal", "Hola, Error", App.titulo("Ana"));
         verificar("espacios externos", "Hola, Ana", App.titulo("  Ana  "));
         verificar("nombre nulo", "Hola, Jenkins", App.titulo(null));
         verificar("nombre vacío", "Hola, Jenkins", App.titulo("   "));
